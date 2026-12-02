@@ -96,6 +96,7 @@
 		bottom: 20px;
 		height: inherit;
 		width: inherit;
+		z-index: -1;
 	}
 	:global(.attached-note .staple1){
 		position: relative;
